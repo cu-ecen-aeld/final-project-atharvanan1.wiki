@@ -16,7 +16,7 @@ STM32MP1 Support Package for Yocto
 
 [Application Development for STM32MP1](https://wiki.st.com/stm32mpu/wiki/Getting_started/STM32MP1_boards/STM32MP157C-DK2)
 
-[Starter Package for STM32MP1](https://www.st.com/en/embedded-software/stm32mp1starter.html)t
+[Starter Package for STM32MP1](https://www.st.com/en/embedded-software/stm32mp1starter.html)
 
 [Distribution Package for STM32MP1](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Distribution_Package)
 
