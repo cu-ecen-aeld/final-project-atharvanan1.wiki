@@ -20,7 +20,7 @@ STM32MP1 Support Package for Yocto
 
 [Developer Package for STM32MP1](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Developer_Package)
 
-[Information on LEDs and Buttons on STM32MP157A-DK1](https://wiki.st.com/stm32mpu/wiki/LEDs_and_buttons_on_STM32_MPU_boards)
+[Hardware Platform Details - STM32MP157A-DK1](https://wiki.st.com/stm32mpu/wiki/STM32MP157X-DKX_-_hardware_description)
 
 
 
