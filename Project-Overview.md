@@ -50,11 +50,11 @@ We are planning to leverage some of the aesdsocket source code to send and recei
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted [here](https://github.com/atharvanan1/aesd_project_build).
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Linux Application code will be hosted [here](https://github.com/atharvanan1/aesd_linux_app)
 
-We request X additional repositories for application Y and Z.
+Application for M4 Core will be hosted [here](https://github.com/atharvanan1/aesd_m4_app)
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
