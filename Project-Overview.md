@@ -29,19 +29,26 @@ STM32MP1 Support Package for Yocto
 []()
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+[Open ST Linux](https://github.com/STMicroelectronics/meta-st-openstlinux)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+We are planning to leverage some of the aesdsocket source code to send and receive data over Internet IP.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+1. Developing I2C Kernel Driver
+2. Developing Application which utilizes interfacing between ARM Cortex A7 and ARM Cortex M4 Cores
+3. HAL Drivers for ARM Cortex M4 Core utilizing ADC to sample analog voltage
+4. Linux Application leveraging QT APIs
+5. Linux Server Application to send data over to Internet
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+1. [State Machine from PES](https://github.com/atharvanan1/pes_project_4/blob/master/source/state_machine/state_machine.c)
 
 # Source Code Organization
-TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
