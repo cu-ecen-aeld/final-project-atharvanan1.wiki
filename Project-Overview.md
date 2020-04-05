@@ -9,9 +9,22 @@ Include at least one block diagram showing all hardware components and interacti
 TBD: Mention whether you plan to use buildroot or Yocto.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
+STM32MP1 Support Package for Yocto
+[Link Here]()
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+[Application Development for STM32MP1](https://wiki.st.com/stm32mpu/wiki/Getting_started/STM32MP1_boards/STM32MP157C-DK2)
+
+[Starter Package for STM32MP1](https://www.st.com/en/embedded-software/stm32mp1starter.html)t
+
+[Distribution Package for STM32MP1](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Distribution_Package)
+
+[Developer Package for STM32MP1](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Developer_Package)
+
+[Information on LEDs and Buttons on STM32MP157A-DK1](https://wiki.st.com/stm32mpu/wiki/LEDs_and_buttons_on_STM32_MPU_boards)
+
+
+
+[]()
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
