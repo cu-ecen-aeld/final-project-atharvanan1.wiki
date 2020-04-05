@@ -9,6 +9,7 @@ Include at least one block diagram showing all hardware components and interacti
 TBD: Mention whether you plan to use buildroot or Yocto.
 
 # Hardware Platform
+**Note: This is to be populated with time**
 STM32MP1 Support Package for Yocto
 [Link Here]()
 
