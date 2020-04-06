@@ -72,4 +72,4 @@ Application for M4 Core will be hosted [here](https://github.com/atharvanan1/aes
 
 # Schedule Page
 
-[Final Project Assignment Schedule Page Template](https://github.com/cu-ecen-5013/final-project-atharvanan1/wiki/Final-Project-Assignment-Schedule-Page)
+[Final Project Assignment Schedule Page](https://github.com/cu-ecen-5013/final-project-atharvanan1/wiki/Final-Project-Assignment-Schedule-Page)
