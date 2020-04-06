@@ -1,5 +1,3 @@
-This page is a template for final project related scheduling tasks
-
 ## Status Icons
 Please use these status icons for the status column:
 
@@ -21,5 +19,6 @@ Please use these status icons for the status column:
 | Sprint 1 | :x: | Bryan Cisneros | [Select Cloud Server](https://github.com/atharvanan1/aesd_linux_app/issues/2) |
 | Sprint 1 | :x: | Bryan Cisneros | [Set up cloud server and device](https://github.com/atharvanan1/aesd_linux_app/issues/4) |
 | Sprint 1 | :x: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
-| Sprint 1 | :x: | Atharva Nandanwar | [Develop an M4 application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
+| Sprint 1 | :x: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
 | Sprint 2 | :x: | Bryan Cisneros | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
+| Sprint 2 | :x: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
