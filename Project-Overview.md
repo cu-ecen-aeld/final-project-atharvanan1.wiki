@@ -1,16 +1,26 @@
 TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+### Description
+In this project, we will develop an IoT device which sends and receives temperature sensor data to a remote cloud server, using the STM32MP1 as our hardware platform and Yocto as our build system.
 
+### Motivation
+The motivation for this system is largely for our own education - we are excited to learn how to develop a complete IoT solution, all the way from gathering sensor data to sending it to the cloud and displaying it to the user. In addition, we will be developing a useful application which will allow the user to monitor temperature remotely.
+
+### High-level goals
+1. Create an application to send/receive data to/from the cloud
+2. Develop a custom I2C kernel driver and interface with a temperature sensor
+3. Create a display/UI to display data received from the cloud
+4. Build our custom Linux kernel using Yocto
+
+### Block Diagram
+![HW Block Diagram](https://github.com/cu-ecen-5013/final-project-atharvanan1/blob/master/block-diagrams/hw-block-diagram.png)
 
 # Target Build System
 
 Yocto
 
 # Hardware Platform
-**Note: This is to be populated with time**
 
 STM32MP1 Support Package for Yocto [Link to be populated]()
 
