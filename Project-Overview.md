@@ -11,7 +11,7 @@ The motivation for this system is largely for our own education - we are excited
 3. Create a display/UI to display data received from the cloud
 4. Build our custom Linux kernel using Yocto
 
-### Block Diagram
+### Block Diagrams
 ![HW Block Diagram](https://github.com/cu-ecen-5013/final-project-atharvanan1/blob/master/block-diagrams/hw-block-diagram.png)
 
 ![SW Block Diagram](https://github.com/cu-ecen-5013/final-project-atharvanan1/blob/master/block-diagrams/sw-block-diagram.png)
