@@ -22,8 +22,8 @@ Please use these status icons for the status column:
 | Sprint 1 | :x: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
 | Sprint 2 | :x: | Bryan Cisneros | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
 | Sprint 2 | :x: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
-| Sprint 2 | :x: | Atharva Nandanwar | [
-Develop I2C Temperature Sensor Module - Initial Bringup](https://github.com/atharvanan1/aesd_linux_app/issues/3) |
-| Sprint 2 | :x: | Atharva Nandanwar | [
-Develop I2C Temperature Sensor Module - Source Code](https://github.com/atharvanan1/aesd_linux_app/issues/5) |
+| Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Initial Bringup](https://github.com/atharvanan1/aesd_linux_app/issues/3) |
+| Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Source Code](https://github.com/atharvanan1/aesd_linux_app/issues/5) |
 | Sprint 3 | :x: | Atharva Nandanwar | [Install I2C Driver Module](https://github.com/atharvanan1/aesd_project_build/issues/5) |
+| Sprint 3 | :x: | Atharva Nandanwar | [ARM Cortex M4 - Add ADC measurement](https://github.com/atharvanan1/aesd_m4_app/issues/2) |
+| Sprint 3 | :x: | Bryan Cisneros & Atharva Nandanwar | [Integration, Testing and Validation](https://github.com/atharvanan1/aesd_project_build/issues/7) |
