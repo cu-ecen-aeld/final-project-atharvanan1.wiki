@@ -6,13 +6,13 @@ Include at least one block diagram showing all hardware components and interacti
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+
+Yocto
 
 # Hardware Platform
 **Note: This is to be populated with time**
 
-STM32MP1 Support Package for Yocto
-[Link Here]()
+STM32MP1 Support Package for Yocto [Link to be populated]()
 
 [Application Development for STM32MP1](https://wiki.st.com/stm32mpu/wiki/Getting_started/STM32MP1_boards/STM32MP157C-DK2)
 
@@ -23,10 +23,6 @@ STM32MP1 Support Package for Yocto
 [Developer Package for STM32MP1](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Developer_Package)
 
 [Hardware Platform Details - STM32MP157A-DK1](https://wiki.st.com/stm32mpu/wiki/STM32MP157X-DKX_-_hardware_description)
-
-
-
-[]()
 
 # Open Source Projects Used
 
@@ -57,10 +53,14 @@ Linux Application code will be hosted [here](https://github.com/atharvanan1/aesd
 Application for M4 Core will be hosted [here](https://github.com/atharvanan1/aesd_m4_app)
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+
+
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+1. Bryan Cisneros
+2. Atharva Nandanwar
 
 # Schedule Page
+
+[Final Project Assignment Schedule Page Template](https://github.com/cu-ecen-5013/final-project-atharvanan1/wiki/Final-Project-Assignment-Schedule-Page-Template)
