@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 ### Description
 In this project, we will develop an IoT device which sends and receives temperature sensor data to a remote cloud server, using the STM32MP1 as our hardware platform and Yocto as our build system.
@@ -65,7 +63,6 @@ Linux Application code will be hosted [here](https://github.com/atharvanan1/aesd
 Application for M4 Core will be hosted [here](https://github.com/atharvanan1/aesd_m4_app)
 
 # Group Overview
-
 
 
 ## Team project members:
