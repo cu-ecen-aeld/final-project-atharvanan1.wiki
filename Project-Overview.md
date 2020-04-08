@@ -22,7 +22,7 @@ Yocto
 
 # Hardware Platform
 
-STM32MP1 Support Package for Yocto [Link to be populated]()
+[STM32MP1 Support Package for Yocto](https://github.com/cu-ecen-5013/final-project-atharvanan1/wiki/STM32MP1-Board-Support-Package)
 
 [Application Development for STM32MP1](https://wiki.st.com/stm32mpu/wiki/Getting_started/STM32MP1_boards/STM32MP157C-DK2)
 
