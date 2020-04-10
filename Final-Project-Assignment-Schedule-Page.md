@@ -17,11 +17,11 @@ Please use these status icons for the status column:
 | Sprint 1 | :x: | Atharva Nandanwar | [Hello World Application](https://github.com/atharvanan1/aesd_project_build/issues/3) |
 | Sprint 1 | :x: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
 | Sprint 1 | :x: | Atharva Nandanwar | [Set up M4 Application Interfacing](https://github.com/atharvanan1/aesd_project_build/issues/4) |
-| Sprint 1 | :x: | Bryan Cisneros | [Select Cloud Server](https://github.com/atharvanan1/aesd_linux_app/issues/2) |
-| Sprint 1 | :x: | Bryan Cisneros | [Set up cloud server and device](https://github.com/atharvanan1/aesd_linux_app/issues/4) |
-| Sprint 1 | :x: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
+| Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Select Cloud Server](https://github.com/atharvanan1/aesd_linux_app/issues/2) |
+| Sprint 1 | :heavy_plus_sign: | Bryan Cisneros | [Set up cloud server and device](https://github.com/atharvanan1/aesd_linux_app/issues/4) |
+| Sprint 1 | :heavy_plus_sign: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
 | Sprint 1 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
-| Sprint 2 | :x: | Bryan Cisneros | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
+| Sprint 2 | :heavy_plus_sign: | Bryan Cisneros | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
 | Sprint 2 | :x: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Initial Bringup](https://github.com/atharvanan1/aesd_linux_app/issues/3) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Source Code](https://github.com/atharvanan1/aesd_linux_app/issues/5) |
