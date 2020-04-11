@@ -42,7 +42,7 @@ This will be used to build target distribution and layer our custom application,
 
     b. ```devtool finish <recipe-name> <layer-name>``` to add the recipe to your layer
 
-3. Add ```CORE_IMAGE_EXTRA_INSTALL += " <recipe-name>"``` to st-image-weston.bb
+3. Add ```CORE_IMAGE_EXTRA_INSTALL += " <recipe-name>"``` to layers/meta-st/meta-openstlinux/recipes-st/images/st-image-weston.bb
 
 4. Build the image ```st-image-weston```
 
