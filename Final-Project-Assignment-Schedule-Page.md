@@ -19,7 +19,7 @@ Please use these status icons for the status column:
 | Sprint 2 | :red_circle: | Atharva Nandanwar | [Set up M4 Application Interfacing](https://github.com/atharvanan1/aesd_project_build/issues/4) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Select Cloud Server](https://github.com/atharvanan1/aesd_linux_app/issues/2) |
 | Sprint 1 | :heavy_plus_sign: | Bryan Cisneros | [Set up cloud server and device](https://github.com/atharvanan1/aesd_linux_app/issues/4) |
-| Sprint 1 | :heavy_plus_sign: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
+| Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
 | Sprint 1 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
 | Sprint 2 | :heavy_plus_sign: | Bryan Cisneros | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
 | Sprint 2 | :x: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
