@@ -12,7 +12,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Atharva Nandanwar        | [STM32MP1 Yocto Bringup Documentation and Study](https://github.com/atharvanan1/aesd_project_build/issues/1) |
+| Sprint 2     | :heavy_plus_sign:  | Atharva Nandanwar        | [STM32MP1 Yocto Bringup Documentation and Study](https://github.com/atharvanan1/aesd_project_build/issues/1) |
 | Sprint 1 | :heavy_check_mark: | Atharva Nandanwar | [Set up Yocto Repository](https://github.com/atharvanan1/aesd_project_build/issues/2) |
 | Sprint 1 | :heavy_check_mark: | Atharva Nandanwar | [Hello World Application](https://github.com/atharvanan1/aesd_project_build/issues/3) |
 | Sprint 2 | :heavy_plus_sign: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
