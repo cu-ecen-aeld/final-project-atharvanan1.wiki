@@ -36,7 +36,7 @@ Yocto
 
 # Open Source Projects Used
 
-[Open ST Linux](https://github.com/STMicroelectronics/meta-st-openstlinux)
+[Open ST Linux](https://github.com/STMicroelectronics/meta-st-openstlinux) - OpenSTLinux project by STMicroelectronics  based on Yocto and OpenEmbedded framework.
 
 # Previously Discussed Content
 
