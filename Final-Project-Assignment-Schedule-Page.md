@@ -12,11 +12,8 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 2     | :heavy_plus_sign:  | Atharva Nandanwar        | [STM32MP1 Yocto Bringup Documentation and Study](https://github.com/atharvanan1/aesd_project_build/issues/1) |
 | Sprint 1 | :heavy_check_mark: | Atharva Nandanwar | [Set up Yocto Repository](https://github.com/atharvanan1/aesd_project_build/issues/2) |
 | Sprint 1 | :heavy_check_mark: | Atharva Nandanwar | [Hello World Application](https://github.com/atharvanan1/aesd_project_build/issues/3) |
-| Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
-| Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [Set up M4 Application Interfacing](https://github.com/atharvanan1/aesd_project_build/issues/4) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Select Cloud Server](https://github.com/atharvanan1/aesd_linux_app/issues/2) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Set up cloud server and device](https://github.com/atharvanan1/aesd_linux_app/issues/4) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Add meta-iotedge to yocto build](https://github.com/atharvanan1/aesd_project_build/issues/8) |
@@ -28,6 +25,9 @@ Please use these status icons for the status column:
 | Sprint 2 | :x: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Initial Bringup (dropped)](https://github.com/atharvanan1/aesd_linux_app/issues/3) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Source Code (dropped)](https://github.com/atharvanan1/aesd_linux_app/issues/5) |
+| Sprint 2     | :heavy_plus_sign:  | Atharva Nandanwar        | [STM32MP1 Yocto Bringup Documentation and Study](https://github.com/atharvanan1/aesd_project_build/issues/1) |
+| Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
+| Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [Set up M4 Application Interfacing](https://github.com/atharvanan1/aesd_project_build/issues/4) |
 | Sprint 3 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
 | Sprint 3 | :x: | Bryan Cisneros | [Integrate gui with sensor and cloud](https://github.com/atharvanan1/aesd_linux_app/issues/9) |
 | Sprint 3 | :x: | Bryan Cisneros | [Build gui in Yocto](https://github.com/atharvanan1/aesd_linux_app/issues/11) |
