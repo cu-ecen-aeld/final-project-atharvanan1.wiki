@@ -18,8 +18,8 @@ Please use these status icons for the status column:
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Set up cloud server and device](https://github.com/atharvanan1/aesd_linux_app/issues/4) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Add meta-iotedge to yocto build](https://github.com/atharvanan1/aesd_project_build/issues/8) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
-| Sprint 2 | :heavy_plus_sign: | Atharva Nandanwar | [Add build environment for Azure Cloud Application in Yocto]() |
-| Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [Add runtime dependencies for Azure Cloud in Yocto]() |
+| Sprint 2 | :heavy_plus_sign: | Atharva Nandanwar | [Add build environment for Azure Cloud Application in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/11) |
+| Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [Add runtime dependencies for Azure Cloud in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/12) |
 | Sprint 2 | :red_circle: | Bryan Cisneros & Atharva Nandanwar | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
 | Sprint 2 | :heavy_check_mark: | Bryan Cisneros | [Learn how to use QT](https://github.com/atharvanan1/aesd_linux_app/issues/10) |
 | Sprint 2 | :x: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
