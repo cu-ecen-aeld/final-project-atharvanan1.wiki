@@ -21,11 +21,14 @@ Please use these status icons for the status column:
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Set up cloud server and device](https://github.com/atharvanan1/aesd_linux_app/issues/4) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Add meta-iotedge to yocto build](https://github.com/atharvanan1/aesd_project_build/issues/8) |
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
-| Sprint 2 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
 | Sprint 2 | :heavy_plus_sign: | Bryan Cisneros | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
+| Sprint 2 | :heavy_check_mark: | Bryan Cisneros | [Learn how to use QT](https://github.com/atharvanan1/aesd_linux_app/issues/10) |
 | Sprint 2 | :x: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Initial Bringup](https://github.com/atharvanan1/aesd_linux_app/issues/3) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Source Code](https://github.com/atharvanan1/aesd_linux_app/issues/5) |
+| Sprint 3 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
+| Sprint 3 | :x: | Bryan Cisneros | [Integrate gui with sensor and cloud](https://github.com/atharvanan1/aesd_linux_app/issues/9) |
+| Sprint 3 | :x: | Bryan Cisneros | [Build gui in Yocto](https://github.com/atharvanan1/aesd_linux_app/issues/11) |
 | Sprint 3 | :x: | Atharva Nandanwar | [Install I2C Driver Module](https://github.com/atharvanan1/aesd_project_build/issues/5) |
 | Sprint 3 | :red_circle: | Atharva Nandanwar | [ARM Cortex M4 - Add ADC measurement](https://github.com/atharvanan1/aesd_m4_app/issues/2) |
 | Sprint 3 | :x: | Bryan Cisneros & Atharva Nandanwar | [Integration, Testing and Validation](https://github.com/atharvanan1/aesd_project_build/issues/7) |
