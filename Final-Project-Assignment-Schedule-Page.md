@@ -26,7 +26,7 @@ Please use these status icons for the status column:
 | Sprint 2 | :heavy_check_mark: | Bryan Cisneros | [Build azure iot sdk in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/10) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Initial Bringup (dropped)](https://github.com/atharvanan1/aesd_linux_app/issues/3) |
 | Sprint 2 | :x: | Atharva Nandanwar | [Develop I2C Temperature Sensor Module - Source Code (dropped)](https://github.com/atharvanan1/aesd_linux_app/issues/5) |
-| Sprint 2     | :heavy_plus_sign:  | Atharva Nandanwar        | [STM32MP1 Yocto Bringup Documentation and Study](https://github.com/atharvanan1/aesd_project_build/issues/1) |
+| Sprint 2     | :heavy_check_mark:  | Atharva Nandanwar        | [STM32MP1 Yocto Bringup Documentation and Study - Feedback Required](https://github.com/atharvanan1/aesd_project_build/issues/1) |
 | Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
 | Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [Set up M4 Application Interfacing](https://github.com/atharvanan1/aesd_project_build/issues/4) |
 | Sprint 3 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
