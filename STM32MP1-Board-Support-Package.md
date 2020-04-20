@@ -53,3 +53,11 @@ This will be used to build target distribution and layer our custom application,
 2. Add the device tree files into the distribution - [link](https://wiki.st.com/stm32mpu/wiki/How_to_compile_the_device_tree_with_the_Distribution_Package) [alternate](https://wiki.st.com/stm32mpu/wiki/How_to_create_your_own_machine)
 
 3. Verify the device tree settings - [link](https://wiki.st.com/stm32mpu/wiki/How_to_check_that_a_device_tree_resource_is_correctly_set)
+
+## Adding ARM Cortex M4 Applications
+
+1. Temporarily, we are using applications made by STMicroelectronics. Hence, following their directory structure.
+
+2. Create a new recipe `recipes-extended`. Add a folder `m4projects` in the recipe directory. Further, add `m4projects-stm32mp1.bbappend` into `m4projects` folder. This step is required to leverage ARM Cortex M4 application build support in OpenSTLinux Distribution Package. Here, we are just doing to replace the variables set in `meta-st-stm32mp/recipes-extended/m4projects/*` files. 
+
+3. Refer to this commit change to understand how to develop recipes for Custom M4 Applications - [link](https://github.com/atharvanan1/aesd_project_build/compare/1e2cfac52f48c080238cbf1a7937ca02cf4e88de...5a476aabd089954aac86a2581bfaa7905930a849)
