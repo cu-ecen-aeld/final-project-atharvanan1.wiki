@@ -32,6 +32,7 @@ Please use these status icons for the status column:
 | Sprint 3 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Integrate gui with sensor](https://github.com/atharvanan1/aesd_linux_app/issues/9) |
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Build gui in Yocto](https://github.com/atharvanan1/aesd_linux_app/issues/11) |
+| Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Add prov-auth-client recipe](https://github.com/atharvanan1/aesd_project_build/issues/14) |
 | Sprint 3 | :x: | Atharva Nandanwar | [Install I2C Driver Module (dropped)](https://github.com/atharvanan1/aesd_project_build/issues/5) |
 | Sprint 3 | :x: | Atharva Nandanwar | [ARM Cortex M4 - Add ADC measurement](https://github.com/atharvanan1/aesd_m4_app/issues/2) |
 | Sprint 3 | :x: | Atharva Nandanwar | [Develop application for I2C Sensor Reading](https://github.com/atharvanan1/aesd_linux_app/issues/12)
