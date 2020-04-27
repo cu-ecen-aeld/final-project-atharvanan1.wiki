@@ -32,5 +32,5 @@ Please use these status icons for the status column:
 | Sprint 3 | :heavy_check_mark: | Atharva Nandanwar | [Develop application for I2C Sensor Reading](https://github.com/atharvanan1/aesd_linux_app/issues/12)
 | Sprint 3 | :heavy_check_mark: | Atharva Nandanwar | [Add I2C Sensor Application in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/13)
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros & Atharva Nandanwar | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
-| Sprint 3 | :x: | Bryan Cisneros & Atharva Nandanwar | [Integration, Testing and Validation](https://github.com/atharvanan1/aesd_project_build/issues/7) |
+| Sprint 3 | :heavy_check_mark: | Bryan Cisneros & Atharva Nandanwar | [Integration, Testing and Validation](https://github.com/atharvanan1/aesd_project_build/issues/7) |
 | Future Work | :x: | Atharva Nandanwar | [Installing M4 Application using own framework](https://github.com/atharvanan1/aesd_project_build/issues/15)
