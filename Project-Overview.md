@@ -1,15 +1,16 @@
 # Overview
 ### Description
-In this project, we will develop an IoT device which sends and receives temperature sensor data to a remote cloud server, using the STM32MP1 as our hardware platform and Yocto as our build system.
+In this project, we will develop an IoT device which gathers temperature data from I2C Sensor. This project will be based on STM32MP1 Processor.
 
 ### Motivation
-The motivation for this system is largely for our own education - we are excited to learn how to develop a complete IoT solution, all the way from gathering sensor data to sending it to the cloud and displaying it to the user. In addition, we will be developing a useful application which will allow the user to monitor temperature remotely.
+The motivation for this system is largely for our own education - we are excited to learn how Yocto build environment works, how we can utilize this development environment to develop applications - all the way from gathering sensor data to displaying it to the user. In addition, we will be developing a useful application which will allow the user to monitor temperature. Further, we will change the machine configuration for the processor using the Yocto build environment.
 
 ### High-level goals
-1. Create an application to send/receive data to/from the cloud
-2. Develop a custom I2C kernel driver and interface with a temperature sensor
-3. Create a display/UI to display data received from the cloud
-4. Build our custom Linux kernel using Yocto
+1. Create an application to display temperature values using QT.
+2. Develop a I2C library to get data from temperature sensor.
+3. Build our custom Linux system using Yocto
+4. Assign peripherals to different processor using Yocto
+
 
 ### Block Diagrams
 ![HW Block Diagram](https://github.com/cu-ecen-5013/final-project-atharvanan1/blob/master/block-diagrams/hw-block-diagram.png)
