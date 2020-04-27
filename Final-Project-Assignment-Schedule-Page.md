@@ -20,7 +20,7 @@ Please use these status icons for the status column:
 | Sprint 1 | :heavy_check_mark: | Bryan Cisneros | [Data transfer to/from cloud](https://github.com/atharvanan1/aesd_linux_app/issues/6) |
 | Sprint 2 | :heavy_check_mark: | Bryan Cisneros | [Build azure iot sdk in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/10) |
 | Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [Add runtime dependencies for Azure Cloud in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/12) |
-| Sprint 2 | :red_circle: | Bryan Cisneros & Atharva Nandanwar | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
+| Sprint 2 | :heavy_check_mark: | Bryan Cisneros & Atharva Nandanwar | [Add application package to Yocto](https://github.com/atharvanan1/aesd_project_build/issues/6) |
 | Sprint 2 | :heavy_check_mark: | Bryan Cisneros | [Learn how to use QT](https://github.com/atharvanan1/aesd_linux_app/issues/10) |
 | Sprint 2 | :heavy_check_mark: | Bryan Cisneros | [Display/UI](https://github.com/atharvanan1/aesd_linux_app/issues/8) |
 | Sprint 2 | :heavy_check_mark: | Bryan Cisneros | [Build azure iot sdk in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/10) |
@@ -34,7 +34,7 @@ Please use these status icons for the status column:
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Build gui in Yocto](https://github.com/atharvanan1/aesd_linux_app/issues/11) |
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Add prov-auth-client recipe](https://github.com/atharvanan1/aesd_project_build/issues/14) |
 | Sprint 3 | :x: | Atharva Nandanwar | [Install I2C Driver Module (dropped)](https://github.com/atharvanan1/aesd_project_build/issues/5) |
-| Sprint 3 | :x: | Atharva Nandanwar | [ARM Cortex M4 - Add ADC measurement](https://github.com/atharvanan1/aesd_m4_app/issues/2) |
-| Sprint 3 | :x: | Atharva Nandanwar | [Develop application for I2C Sensor Reading](https://github.com/atharvanan1/aesd_linux_app/issues/12)
-| Sprint 3 | :red_circle: | Atharva Nandanwar | [Add I2C Sensor Application in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/13)
+| Sprint 3 | :x: | Atharva Nandanwar | [ARM Cortex M4 - Add ADC measurement (dropped)](https://github.com/atharvanan1/aesd_m4_app/issues/2) |
+| Sprint 3 | :heavy_check_mark: | Atharva Nandanwar | [Develop application for I2C Sensor Reading](https://github.com/atharvanan1/aesd_linux_app/issues/12)
+| Sprint 3 | :heavy_check_mark: | Atharva Nandanwar | [Add I2C Sensor Application in Yocto](https://github.com/atharvanan1/aesd_project_build/issues/13)
 | Sprint 3 | :x: | Bryan Cisneros & Atharva Nandanwar | [Integration, Testing and Validation](https://github.com/atharvanan1/aesd_project_build/issues/7) |
