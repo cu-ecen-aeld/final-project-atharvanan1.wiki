@@ -40,19 +40,18 @@ Yocto
 
 # Previously Discussed Content
 
-We are planning to leverage some of the aesdsocket source code to send and receive data over Internet IP.
+No previously discussed content used
 
 # New Content
 
-1. Developing I2C Kernel Driver
-2. Developing Application which utilizes interfacing between ARM Cortex A7 and ARM Cortex M4 Cores
-3. HAL Drivers for ARM Cortex M4 Core utilizing ADC to sample analog voltage
+1. Setting up Yocto build environment for STM32MP1 Board
+2. Custom peripheral assignment using machine configurations
+3. Setting up custom recipes and modifying pre-existing recipes in Yocto
 4. Linux Application leveraging QT APIs
-5. Linux Server Application to send data over to Internet
 
 # Shared Material
 
-1. [State Machine from PES](https://github.com/atharvanan1/pes_project_4/blob/master/source/state_machine/state_machine.c)
+No shared material used from other courses.
 
 # Source Code Organization
 
