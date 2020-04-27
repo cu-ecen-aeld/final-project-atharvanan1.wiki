@@ -29,7 +29,7 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:  | Atharva Nandanwar        | [STM32MP1 Yocto Bringup Documentation and Study - Feedback Required](https://github.com/atharvanan1/aesd_project_build/issues/1) |
 | Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [ARM Cortex M4 - Develop an application to echo IPCC messages](https://github.com/atharvanan1/aesd_m4_app/issues/1) |
 | Sprint 2 | :heavy_check_mark: | Atharva Nandanwar | [Set up M4 Application Interfacing](https://github.com/atharvanan1/aesd_project_build/issues/4) |
-| Sprint 3 | :x: | Bryan Cisneros | [Server Application](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
+| Sprint 3 | :x: | Bryan Cisneros | [Server Application (dropped)](https://github.com/atharvanan1/aesd_linux_app/issues/7) |
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Integrate gui with sensor](https://github.com/atharvanan1/aesd_linux_app/issues/9) |
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Build gui in Yocto](https://github.com/atharvanan1/aesd_linux_app/issues/11) |
 | Sprint 3 | :heavy_check_mark: | Bryan Cisneros | [Add prov-auth-client recipe](https://github.com/atharvanan1/aesd_project_build/issues/14) |
