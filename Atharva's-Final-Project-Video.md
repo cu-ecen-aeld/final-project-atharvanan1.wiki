@@ -18,7 +18,7 @@ Challenges
 My most difficult challenge when implementing this project were:
 
     Understanding Yocto Build System
-    Understanding M4 Project Integration - still under works
+    Understanding M4 Project Integration - worked on for some time
     Getting the Azure IoT SDK to build
 
 Lessons Learned
