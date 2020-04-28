@@ -13,17 +13,17 @@ The video demonstrates:
 3. Connecting I2C Sensor to the board
 4. Show temperature updates from the I2C Sensor
 
-Challenges
+## Challenges
 
-My most difficult challenge when implementing this project were:
+**My most difficult challenge when implementing this project were:**
 
 1. Understanding Yocto Build System
 2. Understanding M4 Project Integration - worked on for some time
 3. Getting the Azure IoT SDK to build
 
-Lessons Learned
+## Lessons Learned
 
-The most important topics I learned from this project were:
+**The most important topics I learned from this project were:**
 
 1. Leveraging Yocto System for Building Linux
 2. Changing different files and parameters in Yocto to make modular setup
