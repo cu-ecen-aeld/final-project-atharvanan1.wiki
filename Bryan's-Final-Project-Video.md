@@ -4,14 +4,14 @@ This page provide's an overview of Bryan Cisneros' contribution to the AESD Fina
 
 # Video Outline
 
-See <TODO: insert link to video>
+Watch the [demo video](https://drive.google.com/open?id=1QxaeuAhTF5zIwfIE_BYFbdJY7nZUJcOw)
 
 The video demonstrates:
 * Azure portal - IoT Hub and IoT Edge
-* Azure IoT Edge device - runtime environment
+* Azure IoT Edge device
 * Sending a message to the cloud
 * Qt gui
-* Building in Yocto - meta-iotedge and meta-iot-cloud
+* Building in Yocto
 
 ## Challenges
 
